@@ -2,4 +2,17 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Vibrant Dark Theme Colors -->
+    <color name="app_background">#0F172A</color>
+    <color name="display_background">#1E293B</color>
+    <color name="display_text">#F8FAFC</color>
+    <color name="btn_number_bg">#334155</color>
+    <color name="btn_number_text">#FFFFFF</color>
+    <color name="btn_function_bg">#4C1D95</color>
+    <color name="btn_function_text">#E0E7FF</color>
+    <color name="btn_operator_bg">#EA580C</color>
+    <color name="btn_operator_text">#FFFFFF</color>
+    <color name="btn_equal_bg">#7C3AED</color>
+    <color name="btn_equal_text">#FFFFFF</color>
 </resources>
